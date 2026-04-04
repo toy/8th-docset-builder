@@ -10,6 +10,7 @@ Build instructions:
 ```shell
 git clone https://github.com/toy/8th-docset-builder.git
 cd 8th-docset-builder
+bundle install
 make
 ```
 

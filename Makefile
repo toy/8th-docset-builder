@@ -1,7 +1,7 @@
 build : 8th.docset.tgz
 
 8th.docset.tgz : 8th.docset
-	docker run --rm -it -v "$$(pwd)":/here -w /here ubuntu tar --exclude='.DS_Store' -cvzf "$@" "$<"
+	docker run --rm -i -v "$$(pwd)":/here -w /here ubuntu tar --exclude='.DS_Store' -cvzf "$@" "$<"
 
 8th.docset : out
 	rm -rf "$@"
