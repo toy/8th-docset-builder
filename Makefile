@@ -9,6 +9,8 @@ build : 8th.docset.tgz
 
 out : basis prepare
 	rm -rf "$@"
+	mkdir "$@"
+	ln icon.png "$@"
 	./prepare
 
 basis :

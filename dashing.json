@@ -2,6 +2,7 @@
   "name": "The 8th™ Programming Language",
   "package": "8th",
   "index": "words.html",
+  "icon32x32": "icon.png",
   "externalURL": "https://8th-dev.com/words.html",
   "selectors": {
     "h2": {"attr": "title", "type": "Namespace"},
